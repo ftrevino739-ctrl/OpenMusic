@@ -1,34 +1,21 @@
 # OpenMusic
 
-OpenMusic es una aplicación web gratuita y sin publicidad propia para descubrir partituras abiertas y practicar archivos MIDI con instrumentos General MIDI y un teclado sincronizado.
+OpenMusic es un sitio estático: no necesita Node.js, servidor propio, cuenta ni instalación para que los visitantes lo usen. Se publica directamente desde GitHub Pages.
 
-## Características
-- Catálogo multi-proveedor y enlaces a fuentes originales.
-- Reproductor MIDI con pistas/canales independientes.
-- Teclado visual de 88 teclas con notas activas resaltadas.
-- Selección de fragmentos para practicar secciones concretas.
-- Visor MusicXML y PDF e importación local de MIDI, MusicXML, MXL y PDF.
-- Favoritos locales sin cuenta.
-
-## Desarrollo
-Requiere Node.js 20.19+ o 22.12+.
-
-```bash
-npm install
-npm run dev
-```
-
-Comprobaciones:
-```bash
-npm run typecheck
-npm run build
-```
+## Incluye
+- Búsqueda de piezas por título, compositor y familia de instrumento.
+- Catálogo inicial de demostración con enlaces a fuentes públicas/editoriales.
+- Ficha de cada pieza con autor, instrumento, nivel, duración, ediciones y proveedor.
+- Reproductor de vista previa sintetizada en el navegador y resaltado sincronizado de notas.
+- Vista de instrumento: teclado para instrumentos de teclas/viento y posiciones de cuerda/traste para instrumentos de cuerda.
+- Repetición de fragmentos A/B, favoritos locales e interfaz para importar archivos.
+- Diseño responsive, minimalista y glass/paper-inspired, sin publicidad propia.
 
 ## Publicación
-El workflow de GitHub Actions en `.github/workflows/deploy.yml` compila y publica en GitHub Pages al hacer push a `main`. Activa GitHub Pages usando GitHub Actions en Settings → Pages.
+GitHub Actions publica los archivos estáticos desde la raíz del repositorio. No ejecuta npm, Node.js ni un backend. El navegador del visitante ejecuta el JavaScript y Web Audio API.
 
-## Fuentes y derechos
-OpenMusic enlaza a los proveedores originales y no redistribuye partituras de terceros. La licencia puede variar por composición, edición y grabación; revisa las condiciones en la ficha del proveedor. Los sitios externos pueden mostrar publicidad o requerir una cuenta.
+## Alcance y datos musicales
+El catálogo incluido es una demostración inicial, no una biblioteca exhaustiva de todos los instrumentos o canciones. Los enlaces conducen a los proveedores originales; disponibilidad, derechos, formatos y condiciones varían por obra y edición. No se copian ni redistribuyen partituras de terceros. Las vistas de notas son una visualización de demostración; para sincronización editorial precisa se requiere un archivo MIDI o MusicXML alineado con la edición.
 
-## Estado
-Esta es una primera versión experimental. La sincronización de partitura con audio requiere un MIDI alineado con la edición musical; el PDF por sí solo no contiene datos de reproducción.
+## Licencia
+Consulta la licencia de este repositorio. Las obras enlazadas conservan sus propias licencias y derechos.
