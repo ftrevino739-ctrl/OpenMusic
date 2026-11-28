@@ -1,21 +1,36 @@
 # OpenMusic
 
-OpenMusic es un sitio estático: no necesita Node.js, servidor propio, cuenta ni instalación para que los visitantes lo usen. Se publica directamente desde GitHub Pages.
+OpenMusic is a static, browser-first sheet-music discovery and practice hub. Visitors do not need Node.js, an account, an app install, or a backend server.
 
-## Incluye
-- Búsqueda de piezas por título, compositor y familia de instrumento.
-- Catálogo inicial de demostración con enlaces a fuentes públicas/editoriales.
-- Ficha de cada pieza con autor, instrumento, nivel, duración, ediciones y proveedor.
-- Reproductor de vista previa sintetizada en el navegador y resaltado sincronizado de notas.
-- Vista de instrumento: teclado para instrumentos de teclas/viento y posiciones de cuerda/traste para instrumentos de cuerda.
-- Repetición de fragmentos A/B, favoritos locales e interfaz para importar archivos.
-- Diseño responsive, minimalista y glass/paper-inspired, sin publicidad propia.
+## Current catalogue
+- 1,462 OpenScore Lieder records (CC0), with distinct work titles, composers, source score IDs and direct links to original MuseScore-hosted OpenScore pages and source files.
+- 196 OpenScore String Quartets records (CC0), including string-quartet works and source files.
+- A small set of independent demonstration entries.
+- Total open-licensed catalogue imported: 1,658 unique OpenScore entries, plus demo pieces.
+- Search shortcuts to MuseScore, IMSLP, Mutopia, Musopen, CPDL and OpenScore for works not in the locally indexed open catalogue.
 
-## Publicación
-GitHub Actions publica los archivos estáticos desde la raíz del repositorio. No ejecuta npm, Node.js ni un backend. El navegador del visitante ejecuta el JavaScript y Web Audio API.
+## Features
+- Search across titles, composers, instrument descriptions and source names.
+- Instrument, source, difficulty and file-format filters; filters combine within a group.
+- Distinct score cards and generated notation thumbnails.
+- Score details, source attribution and links to original editions.
+- Browser audio synthesis and synchronized note highlighting for supported MusicXML/MuseScore XML and MIDI note events.
+- Piano keys, falling-note/full-piano view, and string/fretboard visualization.
+- A/B passage loop, favorites/history stored locally, and import for PDF, MIDI, MusicXML, MuseScore XML and compressed MusicXML (MXL).
+- Responsive dark glass UI; no first-party ads.
 
-## Alcance y datos musicales
-El catálogo incluido es una demostración inicial, no una biblioteca exhaustiva de todos los instrumentos o canciones. Los enlaces conducen a los proveedores originales; disponibilidad, derechos, formatos y condiciones varían por obra y edición. No se copian ni redistribuyen partituras de terceros. Las vistas de notas son una visualización de demostración; para sincronización editorial precisa se requiere un archivo MIDI o MusicXML alineado con la edición.
+## Static hosting
+GitHub Pages serves the root index.html and JSON catalogues in data/. No Node.js build, npm install, server process or API key is required for the public site. Browser APIs and static files handle the interaction.
 
-## Licencia
-Consulta la licencia de este repositorio. Las obras enlazadas conservan sus propias licencias y derechos.
+## Sources, rights and attribution
+The OpenScore Lieder and String Quartets datasets are CC0 and retain their source IDs and links. OpenMusic does not bulk-copy MuseScore community uploads or bypass access controls. MuseScore community scores remain discoverable through MuseScore's own search and score pages; their licenses and download permissions vary by author and work. IMSLP, Mutopia, Musopen and CPDL are linked as external discovery sources, and their own terms and licenses apply. Do not assume every score is public domain in every country; check the individual edition and jurisdiction before reuse.
+
+## Current limitations
+- The included CC0 catalogue is strongest in art song and string quartet repertoire; it is not yet a comprehensive index of every instrument or every contemporary song.
+- The external provider shortcuts open the providers' own search pages rather than scraping or mirroring their catalogues.
+- The note player uses available symbolic note events. A scanned PDF alone does not contain MIDI timing; exact score-following requires aligned MusicXML/MIDI data. PDF import is for viewing, not automatic optical music recognition.
+- The score thumbnail is a lightweight notation preview; it is not a full MuseScore engraving engine.
+
+## Credits
+- OpenScore Lieder: https://github.com/OpenScore/Lieder (CC0)
+- OpenScore String Quartets: https://github.com/OpenScore/StringQuartets (CC0)
